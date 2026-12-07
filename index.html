@@ -8,7 +8,7 @@
   <!-- Vorschau auf GitHub Pages: nicht indexieren. Beim Livegang entfernen. -->
   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="https://psych-beratung.eu/">
-  <meta name="theme-color" content="#1a2f4b">
+  <meta name="theme-color" content="#263a30">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
@@ -111,7 +111,7 @@
           <h1>Psychologische Beratung in Günzburg und Offingen</h1>
           <p class="lead">Ehrlich, direkt und manchmal ungewöhnlich. In der Praxis, bei Ihnen zu Hause oder online.</p>
           <div class="actions">
-            <a class="btn btn-primary" href="#kontakt">Erstgespräch anfragen</a>
+            <a class="btn btn-primary btn-arrow" href="#kontakt">Erstgespräch anfragen<svg class="icon" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-arrow"/></svg></a>
             <a class="btn btn-quiet" href="tel:+491636863483">
               <svg class="icon" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-phone"/></svg>
               0163 686 34 83
@@ -130,9 +130,9 @@
 
     <section class="concerns" aria-labelledby="anliegen-titel">
       <div class="wrap">
-        <h2 id="anliegen-titel">Womit Menschen zu mir kommen</h2>
+        <h2 data-reveal="mask" id="anliegen-titel">Womit Menschen zu mir kommen</h2>
         <p class="section-intro">Manchmal ist es ein klares Problem. Manchmal nur das Gefühl, dass es so nicht weitergeht.</p>
-        <div class="concern-groups">
+        <div class="concern-groups" data-reveal="list">
           <div class="concern-group">
             <h3>Partnerschaft und Familie</h3>
             <ul>
@@ -164,8 +164,8 @@
 
     <section class="offer" id="angebot" aria-labelledby="angebot-titel">
       <div class="wrap">
-        <h2 id="angebot-titel">Mein Angebot</h2>
-        <div class="offer-list">
+        <h2 data-reveal="mask" id="angebot-titel">Mein Angebot</h2>
+        <div class="offer-list" data-reveal="list">
           <article class="offer-item" id="psychologische-beratung">
             <h3>Psychologische Beratung</h3>
             <p>Für Einzelne und Paare in schwierigen Lebenslagen. Wir sortieren gemeinsam, was los ist, und entwickeln Lösungen, die zu Ihnen passen. Von Zuhören bis zu klaren Rückmeldungen.</p>
@@ -188,7 +188,7 @@
 
     <section class="family" aria-labelledby="familie-titel">
       <div class="wrap family-grid">
-        <figure class="family-photo">
+        <figure class="family-photo" data-reveal="photo">
           <img src="assets/img/beratung-kinder-familie-1600.webp"
                srcset="assets/img/beratung-kinder-familie-800.webp 800w, assets/img/beratung-kinder-familie-1600.webp 1600w"
                sizes="(min-width: 900px) 55vw, 100vw"
@@ -196,7 +196,7 @@
                alt="Immanuel Schurr im Gespräch mit einem Kind im Beratungsraum.">
         </figure>
         <div class="family-text">
-          <h2 id="familie-titel">Auch für Kinder und Familien</h2>
+          <h2 data-reveal="mask" id="familie-titel">Auch für Kinder und Familien</h2>
           <p>Mit Kindern arbeite ich spielerisch, mit Jugendlichen und Erwachsenen im Gespräch. Als staatlich anerkannter Erzieher begleite ich seit vielen Jahren Familien in schweren Lebenssituationen.</p>
           <p>Ich arbeite deutschlandweit mit Jugendämtern zusammen.</p>
         </div>
@@ -205,11 +205,11 @@
 
     <section class="about" id="ueber-mich" aria-labelledby="ueber-titel">
       <div class="wrap">
-        <blockquote class="about-quote">
+        <blockquote class="about-quote" data-reveal="words">
           <p>„Jeder Mensch weiß, was für ihn das Beste ist. Manchmal braucht es jemanden, der hilft, es klarer zu sehen.“</p>
         </blockquote>
         <div class="about-grid">
-          <figure class="about-photo">
+          <figure class="about-photo" data-reveal="photo">
             <img src="assets/img/immanuel-schurr-portrait-1200.webp"
                  srcset="assets/img/immanuel-schurr-portrait-600.webp 600w, assets/img/immanuel-schurr-portrait-1200.webp 1200w"
                  sizes="(min-width: 900px) 34vw, 100vw"
@@ -217,7 +217,7 @@
                  alt="Porträt von Immanuel Schurr, Psychologischer Berater, in seinem Beratungsraum.">
           </figure>
           <div class="about-text">
-            <h2 id="ueber-titel">Immanuel Schurr</h2>
+            <h2 data-reveal="mask" id="ueber-titel">Immanuel Schurr</h2>
             <p class="about-role">Psychologischer Berater, seit 2009 selbstständig</p>
             <p>Meine Wege sind nicht immer nach Lehrbuch, oft kreativ. Ich streichle niemandem über den Kopf und sage Ihnen ehrlich, was ich sehe, auch wenn es unbequem ist. Dabei gilt: Jeder Mensch ist so, wie er ist, und hat seinen Grund dafür.</p>
             <h3 class="quals-title">Ausbildung und Qualifikationen</h3>
@@ -239,8 +239,8 @@
 
     <section class="process" id="ablauf" aria-labelledby="ablauf-titel">
       <div class="wrap">
-        <h2 id="ablauf-titel">So läuft es ab</h2>
-        <ol class="steps">
+        <h2 data-reveal="mask" id="ablauf-titel">So läuft es ab</h2>
+        <ol class="steps" data-reveal="steps">
           <li>
             <h3>Sie melden sich</h3>
             <p>Per Telefon, E-Mail oder über das Formular. Ein paar Sätze zu Ihrem Anliegen reichen.</p>
@@ -283,13 +283,13 @@
     <section class="contact" id="kontakt" aria-labelledby="kontakt-titel">
       <div class="wrap contact-grid">
         <div class="contact-text">
-          <h2 id="kontakt-titel">Der zweite Sessel ist frei.</h2>
+          <h2 data-reveal="mask" id="kontakt-titel">Der zweite Sessel ist frei.</h2>
           <p>Schreiben Sie mir oder rufen Sie an. Ich melde mich zeitnah bei Ihnen und wir vereinbaren ein Erstgespräch.</p>
           <ul class="contact-direct">
             <li><a href="tel:+491636863483"><svg class="icon" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-phone"/></svg>0163 686 34 83</a></li>
             <li><a href="mailto:info@psych-beratung.eu"><svg class="icon" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-mail"/></svg>info@psych-beratung.eu</a></li>
           </ul>
-          <figure class="contact-photo">
+          <figure class="contact-photo" data-reveal="photo">
             <img src="assets/img/beratungsraum-leer-1600.webp"
                  srcset="assets/img/beratungsraum-leer-800.webp 800w, assets/img/beratungsraum-leer-1600.webp 1600w"
                  sizes="(min-width: 900px) 40vw, 100vw"
@@ -299,69 +299,89 @@
         </div>
 
         <form class="contact-form" id="anfrage" novalidate>
-          <div class="form-row two">
+          <div class="form-progress" aria-hidden="true">
+            <span class="is-active"></span><span></span><span></span>
+          </div>
+          <p class="form-count" aria-live="polite">Schritt <span data-step-now>1</span> von 3</p>
+
+          <fieldset class="form-step is-current" data-step="1">
+            <legend>Worum geht es?</legend>
+            <div class="field">
+              <span class="label" id="l-angebot">Gewünschtes Angebot</span>
+              <div class="chips" role="radiogroup" aria-labelledby="l-angebot">
+                <label class="chip"><input type="radio" name="angebot" value="Psychologische Beratung"><span>Psychologische Beratung</span></label>
+                <label class="chip"><input type="radio" name="angebot" value="Mediation"><span>Mediation</span></label>
+                <label class="chip"><input type="radio" name="angebot" value="Coaching"><span>Coaching</span></label>
+                <label class="chip"><input type="radio" name="angebot" value="MPU-Beratung"><span>MPU-Beratung</span></label>
+                <label class="chip"><input type="radio" name="angebot" value="Kinder und Familien"><span>Kinder und Familien</span></label>
+                <label class="chip"><input type="radio" name="angebot" value="Noch unklar" checked><span>Noch unklar</span></label>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-anliegen">Ihr Anliegen</label>
+              <textarea id="f-anliegen" name="anliegen" rows="5" required></textarea>
+              <p class="hint">Ein paar Sätze reichen. Alles Weitere besprechen wir persönlich.</p>
+              <p class="error" id="e-anliegen">Bitte beschreiben Sie kurz Ihr Anliegen.</p>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-step" data-step="2" hidden>
+            <legend>Ein paar Angaben zu Ihnen</legend>
             <div class="field">
               <label for="f-name">Name</label>
               <input id="f-name" name="name" type="text" autocomplete="name" required>
               <p class="error" id="e-name">Bitte geben Sie Ihren Namen an.</p>
             </div>
-            <div class="field">
-              <label for="f-geschlecht">Geschlecht</label>
-              <select id="f-geschlecht" name="geschlecht">
-                <option value="">Bitte wählen</option>
-                <option>weiblich</option>
-                <option>männlich</option>
-                <option>divers</option>
-                <option>keine Angabe</option>
-              </select>
-            </div>
-          </div>
-          <div class="form-row two">
-            <div class="field">
-              <label for="f-alter">Alter</label>
-              <input id="f-alter" name="alter" type="number" inputmode="numeric" min="1" max="120">
+            <div class="form-row two">
+              <div class="field">
+                <label for="f-geschlecht">Geschlecht</label>
+                <select id="f-geschlecht" name="geschlecht">
+                  <option value="">Bitte wählen</option>
+                  <option>weiblich</option>
+                  <option>männlich</option>
+                  <option>divers</option>
+                  <option>keine Angabe</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-alter">Alter</label>
+                <input id="f-alter" name="alter" type="number" inputmode="numeric" min="1" max="120">
+              </div>
             </div>
             <div class="field">
               <label for="f-ort">Wohnort</label>
               <input id="f-ort" name="wohnort" type="text" autocomplete="address-level2">
               <p class="hint">Nur der Ort, ohne Straße und Hausnummer.</p>
             </div>
-          </div>
-          <div class="form-row two">
+          </fieldset>
+
+          <fieldset class="form-step" data-step="3" hidden>
+            <legend>Wie erreiche ich Sie?</legend>
             <div class="field">
               <label for="f-kontakt">Telefon oder E-Mail</label>
               <input id="f-kontakt" name="kontakt" type="text" autocomplete="email" required>
               <p class="error" id="e-kontakt">Bitte geben Sie an, wie ich Sie erreiche.</p>
             </div>
             <div class="field">
-              <label for="f-angebot">Gewünschtes Angebot</label>
-              <select id="f-angebot" name="angebot">
-                <option value="">Noch unklar</option>
-                <option>Psychologische Beratung</option>
-                <option>Mediation</option>
-                <option>Coaching</option>
-                <option>MPU-Beratung</option>
-                <option>Beratung für Kinder und Familien</option>
-              </select>
+              <label for="f-zeit">Wann erreiche ich Sie am besten?</label>
+              <input id="f-zeit" name="kontaktzeit" type="text" placeholder="z. B. werktags ab 17 Uhr">
             </div>
+            <div class="field check">
+              <input id="f-ds" name="datenschutz" type="checkbox" required>
+              <label for="f-ds">Ich habe die <a href="#datenschutz">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden.</label>
+              <p class="error" id="e-ds">Bitte bestätigen Sie die Datenschutzerklärung.</p>
+            </div>
+          </fieldset>
+
+          <div class="form-nav">
+            <button class="btn btn-back" type="button" data-back hidden>Zurück</button>
+            <button class="btn btn-primary" type="button" data-next>Weiter
+              <svg class="icon" aria-hidden="true" viewBox="0 0 256 256"><use href="#i-arrow"/></svg>
+            </button>
+            <button class="btn btn-primary btn-submit" type="submit" hidden>Erstgespräch anfragen</button>
           </div>
-          <div class="field">
-            <label for="f-anliegen">Ihr Anliegen</label>
-            <textarea id="f-anliegen" name="anliegen" rows="5" required></textarea>
-            <p class="hint">Ein paar Sätze reichen. Alles Weitere besprechen wir persönlich.</p>
-            <p class="error" id="e-anliegen">Bitte beschreiben Sie kurz Ihr Anliegen.</p>
-          </div>
-          <div class="field">
-            <label for="f-zeit">Wann erreiche ich Sie am besten?</label>
-            <input id="f-zeit" name="kontaktzeit" type="text" placeholder="z. B. werktags ab 17 Uhr">
-          </div>
-          <div class="field check">
-            <input id="f-ds" name="datenschutz" type="checkbox" required>
-            <label for="f-ds">Ich habe die <a href="#datenschutz">Datenschutzerklärung</a> gelesen und bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden.</label>
-            <p class="error" id="e-ds">Bitte bestätigen Sie die Datenschutzerklärung.</p>
-          </div>
-          <button class="btn btn-primary btn-submit" type="submit">Erstgespräch anfragen</button>
-          <div class="form-success" role="status" hidden>
+
+          <div class="form-success" role="status" tabindex="-1" hidden>
             <h3>Danke, Ihre Anfrage ist da.</h3>
             <p>Ich melde mich zeitnah bei Ihnen.</p>
           </div>
@@ -399,6 +419,7 @@
     <symbol id="i-pin" viewBox="0 0 256 256" fill="currentColor"><path d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z"/></symbol>
     <symbol id="i-house" viewBox="0 0 256 256" fill="currentColor"><path d="M219.31,108.68l-80-80a16,16,0,0,0-22.62,0l-80,80A15.87,15.87,0,0,0,32,120v96a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V160h32v56a8,8,0,0,0,8,8h64a8,8,0,0,0,8-8V120A15.87,15.87,0,0,0,219.31,108.68ZM208,208H160V152a8,8,0,0,0-8-8H104a8,8,0,0,0-8,8v56H48V120l80-80,80,80Z"/></symbol>
     <symbol id="i-video" viewBox="0 0 256 256" fill="currentColor"><path d="M251.77,73a8,8,0,0,0-8.21.39L208,97.05V72a16,16,0,0,0-16-16H32A16,16,0,0,0,16,72V184a16,16,0,0,0,16,16H192a16,16,0,0,0,16-16V159l35.56,23.71A8,8,0,0,0,248,184a8,8,0,0,0,8-8V80A8,8,0,0,0,251.77,73ZM192,184H32V72H192V184Zm48-22.95-32-21.33V116.28L240,95Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 256 256" fill="currentColor"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></symbol>
   </svg>
   <script src="assets/js/main.js" defer></script>
 </body>
