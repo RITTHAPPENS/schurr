@@ -1,18 +1,8 @@
 document.documentElement.classList.add("js");
+// Einstieg: Logo-Komposition baut sich einmal auf
+requestAnimationFrame(() => requestAnimationFrame(() => document.querySelector(".hero")?.classList.add("is-ready")));
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-// Hero: Text steigt, Mast wächst, Tafeln fahren nacheinander aus
-(function () {
-  const hero = document.querySelector(".hero");
-  if (!hero) return;
-  // Kürzer werdende Abstände nach der Kopftafel
-  const starts = [0.62, 0.72, 0.8, 0.86];
-  hero.querySelectorAll("a.sign").forEach((s, i) => s.style.setProperty("--sd", starts[i] + "s"));
-  requestAnimationFrame(() => requestAnimationFrame(() => hero.classList.add("is-ready")));
-  // Nach dem Auftritt keine Verzögerung mehr für Hover und Fokus
-  setTimeout(() => hero.querySelectorAll("a.sign").forEach((s) => s.style.setProperty("--sd", "0s")), 1700);
-})();
 
 // Header bekommt Schatten, sobald der Seitenanfang verlassen ist
 (function () {
@@ -33,7 +23,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   els.forEach((el) => {
     const type = el.dataset.reveal;
     if (type === "list") [...el.children].forEach((c, i) => c.style.setProperty("--d", (gaps[i] ?? 0.3) + "s"));
-    if (type === "route") [...el.children].forEach((c, i) => c.style.setProperty("--d", [0, 0.5, 1.0][i] + "s"));
+    if (type === "steps") [...el.children].forEach((c, i) => c.style.setProperty("--d", i * 0.28 + "s"));
   });
   if (!("IntersectionObserver" in window) || reduceMotion) {
     els.forEach((el) => el.classList.add("is-in"));
@@ -50,7 +40,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   );
   els.forEach((el) => {
     // Maskierte Überschriften sind unsichtbar beschnitten: den Elternblock beobachten
-    if (el.dataset.reveal === "never") {
+    if (el.dataset.reveal === "mask") {
       el.parentElement._revealEl = el;
       io.observe(el.parentElement);
     } else io.observe(el);
