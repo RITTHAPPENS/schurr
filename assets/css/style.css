@@ -175,6 +175,8 @@ a:hover { color: var(--petrol-dark); }
   gap: 32px;
   min-height: 72px;
 }
+.wordmark img { width: 230px; height: auto; }
+.footer-logo { width: 200px; height: auto; margin-bottom: 14px; }
 .wordmark {
   display: flex;
   flex-direction: column;
@@ -234,7 +236,7 @@ a:hover { color: var(--petrol-dark); }
 }
 .lead {
   margin-top: 24px;
-  max-width: 30ch;
+  max-width: 36ch;
   font-size: clamp(1.2rem, 0.6vw + 1.05rem, 1.45rem);
   line-height: 1.45;
   color: var(--ink-soft);
@@ -607,7 +609,7 @@ a:hover { color: var(--petrol-dark); }
   .header-phone span { display: none; }
   .header-phone { width: 48px; height: 48px; justify-content: center; border-radius: 50%; border: 1.5px solid rgb(21 33 44 / 0.18); }
   .header-phone .icon { width: 1.3em; height: 1.3em; }
-  .wordmark-name { font-size: 1.35rem; }
+  .wordmark img { width: 190px; }
   .places-grid { grid-template-columns: 1fr; }
   .form-row.two { grid-template-columns: 1fr; }
   .actions .btn { width: 100%; justify-content: center; }
