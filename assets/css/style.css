@@ -244,11 +244,6 @@ a:hover { color: var(--petrol-dark); }
   color: var(--ink-soft);
 }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
-/* Verbandsmitgliedschaft gut sichtbar im Einstieg (Kundenwunsch) */
-.hero-vfp { display: flex; align-items: center; gap: 14px; margin-top: 32px; padding-top: 22px; border-top: 1px solid rgb(29 39 34 / 0.12); max-width: 46ch; }
-.hero-vfp img { width: 58px; height: auto; flex: none; }
-.hero-vfp p { font-size: 0.9rem; line-height: 1.4; color: var(--ink-soft); }
-.hero-vfp strong { color: var(--ink); font-size: 1rem; }
 .hero-photo img {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -771,4 +766,52 @@ a:hover { color: var(--petrol-dark); }
 }
 @media (max-width: 560px) {
   .form-nav .btn { flex: 1; justify-content: center; }
+}
+
+/* Verbandssiegel: liegt wie ein Stempel auf der Ecke des Raumfotos */
+.photo-frame { position: relative; }
+.vfp-stamp {
+  position: absolute;
+  left: -34px;
+  bottom: -38px;
+  width: 132px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgb(185 169 140 / 0.55), 0 0 0 7px #fff, 0 0 0 8px rgb(185 169 140 / 0.35), 0 18px 34px -16px rgb(29 39 34 / 0.45);
+  rotate: -8deg;
+}
+.vfp-stamp img { width: 100%; height: auto; }
+.vfp-caption {
+  margin-top: 16px;
+  padding-left: 118px;
+  max-width: 560px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+.vfp-caption strong { display: block; color: var(--ink); font-family: var(--display); font-weight: 600; font-size: 1.05rem; margin-bottom: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Nach dem Öffnen der Tür wird das Siegel einmal aufgedrückt */
+  .js .vfp-stamp { opacity: 0; scale: 1.25; transition: opacity 0.25s ease 1.15s, scale 0.45s var(--ease) 1.15s; }
+  .js .vfp-caption { opacity: 0; transition: opacity 0.5s var(--ease) 1.35s; }
+  .js .hero-photo.is-open .vfp-stamp { opacity: 1; scale: 1; }
+  .js .hero-photo.is-open .vfp-caption { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .js .vfp-stamp, .js .vfp-caption { animation: stamp-fade 0.3s ease both; }
+}
+@keyframes stamp-fade { from { opacity: 0; } }
+
+@media (max-width: 1080px) {
+  .vfp-stamp { left: -14px; width: 112px; }
+  .vfp-caption { padding-left: 108px; }
+}
+@media (max-width: 860px) {
+  .vfp-stamp { left: 14px; bottom: -34px; width: 104px; padding: 10px; }
+  .vfp-caption { padding-left: 132px; margin-top: 12px; min-height: 64px; }
 }
