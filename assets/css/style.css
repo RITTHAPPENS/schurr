@@ -244,6 +244,11 @@ a:hover { color: var(--petrol-dark); }
   color: var(--ink-soft);
 }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+/* Verbandsmitgliedschaft gut sichtbar im Einstieg (Kundenwunsch) */
+.hero-vfp { display: flex; align-items: center; gap: 14px; margin-top: 32px; padding-top: 22px; border-top: 1px solid rgb(29 39 34 / 0.12); max-width: 46ch; }
+.hero-vfp img { width: 58px; height: auto; flex: none; }
+.hero-vfp p { font-size: 0.9rem; line-height: 1.4; color: var(--ink-soft); }
+.hero-vfp strong { color: var(--ink); font-size: 1rem; }
 .hero-photo img {
   width: 100%;
   aspect-ratio: 4 / 3;
@@ -701,6 +706,7 @@ a:hover { color: var(--petrol-dark); }
   .js .hero.is-ready .hero-text > * { opacity: 1; transform: none; }
   .js .hero.is-ready .hero-text > :nth-child(2) { transition-delay: 0.12s; }
   .js .hero.is-ready .hero-text > :nth-child(3) { transition-delay: 0.2s; }
+  .js .hero.is-ready .hero-text > :nth-child(4) { transition-delay: 0.26s; }
 
   /* Überschriften steigen aus einer Maske */
   .js [data-reveal="mask"] {
